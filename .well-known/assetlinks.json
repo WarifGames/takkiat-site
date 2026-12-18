@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.WarifTechnologies.wishalsalfah",
+      "sha256_cert_fingerprints": [
+        "72:5A:E1:4A:2A:B9:0B:8D:FB:AB:63:23:27:81:DE:5D:09:20:67:6C:04:D7:16:EC:E3:B3:D1:CF:D8:55:8F:BF",
+        "03:39:75:42:E3:40:69:C8:9C:7B:A4:5A:64:2F:15:9C:28:17:78:AF:F0:15:E4:10:73:02:BC:9B:6C:7B:69:4C",
+        "E4:7E:EB:8B:92:D2:81:7E:2C:BE:1C:EC:1A:1E:DF:88:60:61:12:21:E3:2D:A7:41:67:0E:71:33:34:8B:A3:3D"
+      ]
+    }
+  }
+]
