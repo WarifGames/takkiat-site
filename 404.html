@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>تكيات</title>
+<link rel="icon" href="/assets/favicon.png">
+<!--
+  ROOM-LINK groundwork (next build #8). GitHub Pages serves this page for any path it has no file for.
+  A room link https://takyyat.com/r/<game>/<code> opens the app directly when it is installed (universal link /
+  Android app link, see /.well-known). When it lands here the app is missing, so send the player to the store:
+  through the Adjust link when ADJUST_LINK is set (Adjust then hands takyyat://r/<game>/<code> to the app after
+  install), else straight to the store. Any other unknown path goes home.
+  The designed room page replaces the body after the mocks are locked; this file is a bare redirect only.
+-->
+<script>
+(function () {
+  var ADJUST_LINK = "";   // e.g. "https://app.adjust.com/<token>" — set when the Adjust link exists
+  var APP_STORE = "https://apps.apple.com/app/id6741161527";
+  var PLAY_STORE = "https://play.google.com/store/apps/details?id=com.WarifTechnologies.wishalsalfah";
+
+  var m = location.pathname.match(/^\/r\/(?:(\d{1,3})\/)?([0-9٠-٩۰-۹]{4})\/?$/);
+  if (!m) { location.replace("/"); return; }
+
+  var game = m[1] || "";
+  var code = m[2];
+  var deep = "takyyat://r/" + (game ? game + "/" : "") + code;
+  var ua = navigator.userAgent || "";
+  var store = /android/i.test(ua) ? PLAY_STORE : APP_STORE;
+
+  var target = ADJUST_LINK
+    ? ADJUST_LINK + "?deep_link=" + encodeURIComponent(deep) + "&redirect=" + encodeURIComponent(store)
+    : store;
+  location.replace(target);
+})();
+</script>
+</head>
+<body></body>
+</html>

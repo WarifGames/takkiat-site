@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ZPZWHW52L3.com.Warif-Technologies.OutofContext"],
+        "components": [
+          { "/": "/r/*", "comment": "room link: /r/<game>/<code> opens the room in the app" }
+        ]
+      }
+    ]
+  }
+}
